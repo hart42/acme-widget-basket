@@ -13,6 +13,9 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
+        // Seed products for the widget store
+        $this->call(ProductSeeder::class);
+
         // User::factory(10)->create();
 
         User::factory()->create([
